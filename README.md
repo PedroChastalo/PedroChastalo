@@ -9,23 +9,23 @@
 
 </div>
 
-## 👨‍💻 Sobre Mim
+## 👨‍💻 About Me
 
-Engenheiro Fullstack junior no LAMIA, trabalhando em diversos projetos como a *Muvien* , uma plataforma SaaS de ponta desenvolvendo soluções avançadas de logística. *INAI* uma plataforma de gestão financeira de impresas com o auxilia de IA. Sou especializado na construção de aplicações web escaláveis e de alta performance com foco em experiências excepcionais para o usuário. Como estudante de Ciência da Computação na UTFPR e membro do [LAMIA](https://www.lamia-edu.com/) (Laboratório de Aprendizado de Máquina e Imagens Aplicados à Indústria), combino conhecimento acadêmico com experiência prática na indústria.
+Junior Fullstack Engineer at LAMIA, working on various projects such as **Muvien**, a cutting-edge SaaS platform developing advanced logistics solutions, and **INAI**, an AI-assisted corporate financial management platform. I specialize in building scalable, high-performance web applications with a focus on exceptional user experiences. As a Computer Science student at UTFPR and a member of [LAMIA](https://www.lamia-edu.com/) (Laboratory of Applied Machine Learning and Images for Industry), I combine academic knowledge with practical industry experience.
 
-Destaco-me na arquitetura de sistemas leves, rápidos e escaláveis utilizando padrões de design modernos e melhores práticas. Minha expertise abrange todo o stack de desenvolvimento web, com particular força em tecnologias frontend e uma base sólida em desenvolvimento backend.
+I excel in designing lightweight, fast, and scalable system architectures using modern design patterns and best practices. My expertise spans the entire web development stack, with particular strength in frontend technologies and a solid foundation in backend development.
 
-## 🚀 Habilidades Profissionais
+##  Professional Skills
 
-- **Arquitetura de Design**: Expertise em projetar arquiteturas frontend escaláveis e manteníveis
-- **Otimização de Performance**: Criação de aplicações extremamente rápidas com renderização e tempos de carregamento otimizados
-- **Implementação de Segurança**: Implementação de sistemas robustos de autenticação e autorização (RBAC, ABAC)
-- **Padrões de Design**: Proficiente em padrões modernos de design frontend e gerenciamento de estado
-- **Design Responsivo**: Criação de experiências perfeitas em todos os tipos de dispositivos e tamanhos de tela
-- **Internacionalização**: Construção de aplicações multilíngues com suporte completo a i18n
-- **Acessibilidade**: Garantindo que as aplicações atendam aos padrões WCAG para todos os usuários
+- **Design Architecture**: Expertise in designing scalable and maintainable frontend architectures.
+- **Performance Optimization**: Creating lightning-fast applications with optimized rendering and load times.
+- **Security Implementation**: Implementing robust authentication and authorization systems (RBAC, ABAC).
+- **Design Patterns**: Proficient in modern frontend design patterns and state management.
+- **Responsive Design**: Creating seamless experiences across all device types and screen sizes.
+- **Internationalization**: Building multi-language applications with full i18n support.
+- **Accessibility**: Ensuring applications meet WCAG standards for all users.
 
-## 🛠️ Stack Tecnológico
+##  Tech Stack
 
 ### Frontend
 
@@ -45,9 +45,8 @@ Destaco-me na arquitetura de sistemas leves, rápidos e escaláveis utilizando p
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![CASL](https://img.shields.io/badge/CASL-5A29E4?style=for-the-badge&logo=auth0&logoColor=white)
 
-### DevOps & Ferramentas
+### DevOps & Tools
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -57,18 +56,18 @@ Destaco-me na arquitetura de sistemas leves, rápidos e escaláveis utilizando p
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
 
-### Linguagens
+### Languages
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
 
-## 🎓 Educação
+##  Education
 
-- **Ciência da Computação** - Universidade Tecnológica Federal do Paraná 6 periodo (UTFPR)
-- **Membro Pesquisador** - LAMIA (Laboratório de Aprendizado de Máquina e Imagens Aplicados à Indústria)
+- **B.S. in Computer Science** – Federal University of Technology - Paraná (UTFPR), 6th Semester
+- **Research Member** – LAMIA (Laboratory of Applied Machine Learning and Images for Industry)
 
-## 📫 Contato
+## Contact
 
 - 📧 Email: [Pedrochastalo@gmail.com](mailto:Pedrochastalo@gmail.com)
 - 🔗 LinkedIn: [Pedro Chastalo](https://www.linkedin.com/in/pedro-chastalo/)
@@ -78,6 +77,6 @@ Destaco-me na arquitetura de sistemas leves, rápidos e escaláveis utilizando p
 
 <div align="center">
 
-**Construindo o futuro das aplicações web, uma linha de código por vez.**
+**Building the future of web applications, one line of code at a time.**
 
 </div>
